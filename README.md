@@ -6,7 +6,8 @@ An interactive Power BI dashboard that analyzes a US retailer's **sales, product
 ![DAX](https://img.shields.io/badge/DAX-Measures%20%26%20Columns-0078D4)
 ![Focus](https://img.shields.io/badge/Focus-Retail%20Analytics-2ea44f)
 
-![Superstore Dashboard](screenshots/dashboard.png)
+![Superstore Dashboard](screenshots/dashboard1.png)
+![Superstore Dashboard](screenshots/dashboard2.png)
 
 ---
 
