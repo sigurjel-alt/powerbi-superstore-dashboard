@@ -7,10 +7,10 @@ An interactive two-page Power BI dashboard that analyzes a US retailer's **sales
 ![Focus](https://img.shields.io/badge/Focus-Retail%20Analytics-2ea44f)
 
 ### Page 1: Sales Performance
-![Superstore Dashboard - Sales Performance](screenshots/dashboard1.png)
+![Superstore Dashboard - Sales Performance](screenshot/dashboard1.png)
 
 ### Page 2: Shipping Analysis
-![Superstore Dashboard - Shipping Analysis](screenshots/dashboard2.png)
+![Superstore Dashboard - Shipping Analysis](screenshot/dashboard2.png)
 
 ---
 
